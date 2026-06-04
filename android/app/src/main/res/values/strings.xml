@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">Tagora uses accessibility services to automate WhatsApp status mentions for your campaigns.</string>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "664223393071",
+    "project_id": "tagoraflow-87524",
+    "storage_bucket": "tagoraflow-87524.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:664223393071:android:f828eccbe3ec18455e6dda",
+        "android_client_info": {
+          "package_name": "com.tagora.tagora"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFrJQL8mulZMu0WpuDPWvgWcUoSsfalKc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

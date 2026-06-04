@@ -1,0 +1,97 @@
+name: tagora
+description: "TagoraFlow — Enterprise SaaS WhatsApp Automation Platform"
+publish_to: 'none'
+
+version: 16.0.0+16
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+
+  # ── Database & Persistence ──────────────────────────────────────────────
+  sqflite: ^2.3.0
+  path: ^1.9.0
+  path_provider: ^2.1.1
+  flutter_secure_storage: ^9.0.0
+
+  # ── Encryption (AES-256 for Encrypted Queue) ────────────────────────────
+  encrypt: ^5.0.3
+  crypto: ^3.0.3
+
+  # ── Firebase SaaS Vault ─────────────────────────────────────────────────
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.0
+  cloud_firestore: ^5.4.0
+  google_sign_in: ^6.2.1
+
+  # ── State Management ────────────────────────────────────────────────────
+  provider: ^6.1.2
+
+  # ── Analytics & Charts ──────────────────────────────────────────────────
+  fl_chart: ^0.66.0
+  intl: ^0.19.0
+
+  # ── Permissions & Device ────────────────────────────────────────────────
+  permission_handler: ^11.0.1
+  device_info_plus: ^10.1.0
+
+  # ── File Handling ────────────────────────────────────────────────────────
+  file_picker: ^8.1.2
+  image_picker: ^1.1.2
+
+  # ── Foreground Task / Background Persistence (Anti-Kill Engine) ──────────
+  flutter_foreground_task: ^7.0.0
+
+  # ── Scheduling ──────────────────────────────────────────────────────────
+  android_alarm_manager_plus: ^4.0.3
+
+  # ── Networking ──────────────────────────────────────────────────────────
+  http: ^1.1.0
+
+  # ── Payment ──────────────────────────────────────────────────────────────
+  flutter_paystack_max: ^1.0.1
+  webview_flutter: ^4.4.4
+
+  # ── Environment ──────────────────────────────────────────────────────────
+  flutter_dotenv: ^5.1.0
+
+  # ── Notifications ────────────────────────────────────────────────────────
+  flutter_local_notifications: ^18.0.0
+
+  # ── WhatsApp Intent ──────────────────────────────────────────────────────
+  android_intent_plus: ^4.0.3
+  url_launcher: ^6.3.0
+
+  # ── Fonts & UI ───────────────────────────────────────────────────────────
+  google_fonts: ^6.2.1
+  animations: ^2.0.1
+  local_auth: ^2.1.7
+  flutter_svg: ^2.0.10+1
+  shimmer: ^3.0.0
+  lottie: ^3.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/logo.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
+    - assets/images/logo.png
+
+dependency_overrides:
+  intl: ^0.19.0
+  http: ^1.1.0

@@ -1,0 +1,28 @@
+name: tagora
+description: "A new Flutter project for automating WhatsApp mentions."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  sqflite: ^2.3.0
+  path_provider: ^2.1.1
+  permission_handler: ^11.0.1
+  flutter_accessibility_service: ^2.1.2
+  file_picker: ^11.0.2
+  http: ^1.1.0
+  webview_flutter: ^4.4.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
