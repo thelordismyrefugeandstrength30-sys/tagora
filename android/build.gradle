@@ -1,5 +1,5 @@
 buildscript {
-    ext.kotlin_version = '2.1.0' // Upgraded for Flutter Compatibility
+    ext.kotlin_version = '2.2.20' // Upgraded for Flutter Compatibility
     repositories {
         google()
         mavenCentral()
